@@ -1,7 +1,8 @@
 # Destination
 
 Source: https://github.com/jamesplotts/destination
-Download: https://www.nexusmods.com/railroader/mods/2331 (or the GitHub releases)
+Download: https://github.com/jamesplotts/destination/releases
+Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=destination
 
 A Railroader mod for the 0.6 built-in mod loader. It adds **Destination** to a car's right-click menu. Pick it and the camera jumps to where that car is bound.
 
