@@ -3,6 +3,7 @@
   "version": "__VERSION__",
   "name": "Destination",
   "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/destination",
   "description": "Adds Destination to a car's right-click menu: the camera jumps to where the car is bound, the track its waybill sends it to, or its repair destination.",
   "assemblies": ["Destination.dll"],
   "dependencies": {
