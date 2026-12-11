@@ -1,5 +1,7 @@
 # Destination
 
+**Download:** [railroadermods.com/mod/destination](https://railroadermods.com/mod/destination) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Source: https://github.com/jamesplotts/destination
 Download: https://github.com/jamesplotts/destination/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=destination
