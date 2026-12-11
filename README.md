@@ -4,8 +4,6 @@
 
 Source: https://github.com/jamesplotts/destination
 Download: https://github.com/jamesplotts/destination/releases
-Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=destination
-
 A Railroader mod for the 0.6 built-in mod loader. It adds **Destination** to a car's right-click menu. Pick it and the camera jumps to where that car is bound.
 
 - **Where it looks:** the destination on the car's waybill. The game also fills that in from the car's **When Empty** / **When Loaded** choice, and when you send a car to be sold. If the car has no waybill, the menu uses its **Repair Destination**.
